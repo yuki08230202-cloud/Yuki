@@ -14,6 +14,8 @@
 3. 送れたら「完了」にチェックを入れる（送れなかった場合は、理由をメモに書く）
 4. 作業が終わったら、このグループで私宛にメンションして終了報告をする
 
+▼リスト（共有シート・編集できます）
+https://docs.google.com/spreadsheets/d/1jSi3MJZqVVAMGKkqib9BLhkmFMiFQCLle7QbF_nsl1s/edit?gid=314226798#gid=314226798
 ▼稼働マニュアル
 https://docs.google.com/presentation/d/1pAk3pRAKhppTrLI8EhJpecKWcBtrBuYhSrBGOSPaV6M/edit?slide=id.p#slide=id.p
 ▼問い合わせ情報シート（文面・よくある質問）
